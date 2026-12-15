@@ -1,6 +1,6 @@
 ---
 name: claude-code-bridge
-description: Use when the user asks for work to be done by Claude Code on their dev machine through the bridge connector: running, building, searching or changing anything in a project there, or checking on a job.
+description: "Use when the user asks for work to be done by Claude Code on their dev machine through the bridge connector: running, building, searching or changing anything in a project there, or checking on a job."
 ---
 
 # Working through the Claude Code bridge
